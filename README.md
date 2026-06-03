@@ -1,24 +1,71 @@
-# README
+# レシピ管理アプリ
 
-This README would normally document whatever steps are necessary to get the
-application up and running.
+## 概要
 
-Things you may want to cover:
+SNSなどで見つけたレシピや、自分が作ってもう一度作りたくなったレシピを保存・管理するためのWebアプリケーションです。料理名や食材での検索機能を備えており、登録したレシピをすぐに見つけることができます。
 
-* Ruby version
+---
 
-* System dependencies
+## 使用技術
 
-* Configuration
+| 技術 | バージョン |
+|---|---|
+| Ruby | 3.3.6 |
+| Ruby on Rails | 8.1.3 |
+| SQLite | 3系 |
 
-* Database creation
+---
 
-* Database initialization
+## 機能一覧
 
-* How to run the test suite
+- レシピの一覧表示
+- レシピの詳細表示
+- レシピの新規登録
+- レシピの編集
+- レシピの削除
+- 料理名・食材でのキーワード検索
 
-* Services (job queues, cache servers, search engines, etc.)
+---
 
-* Deployment instructions
+## セットアップ手順
 
-* ...
+### 1. リポジトリをクローン
+
+```bash
+git clone https://github.com/ppurin55/recipe_app.git
+cd recipe_app
+```
+
+### 2. gemのインストール
+
+```bash
+bundle install
+```
+
+### 3. データベースの作成
+
+```bash
+rails db:migrate
+```
+
+### 4. サーバーの起動
+
+```bash
+rails server
+```
+
+### 5. ブラウザでアクセス
+
+```
+http://localhost:3000
+```
+
+---
+
+## 使い方
+
+1. トップページからレシピの一覧を確認できます
+2. 「新しいレシピを追加」からレシピを登録できます
+3. 検索フォームに料理名や食材を入力して検索できます
+4. レシピをクリックすると詳細ページへ移動します
+5. 詳細ページから編集・削除ができます
