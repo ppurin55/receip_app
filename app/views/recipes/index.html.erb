@@ -1,0 +1,14 @@
+<h1>レシピ一覧</h1>
+
+<%= form_with url: recipes_path, method: :get do |f| %>
+  <%= f.text_field :search, placeholder: "料理名や食材で検索", value: params[:search] %>
+  <%= f.submit "検索" %>
+<% end %>
+
+<%= link_to "新しいレシピを追加", new_recipe_path %>
+
+<% @recipes.each do |recipe| %>
+  <p>
+    <%= link_to recipe.title, recipe %>
+  </p>
+<% end %>

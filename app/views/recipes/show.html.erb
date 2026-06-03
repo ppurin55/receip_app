@@ -1,0 +1,13 @@
+
+<h1><%= @recipe.title %></h1>
+
+<h2>食材</h2>
+<p><%= @recipe.ingredients %></p>
+
+<h2>作り方</h2>
+<p><%= @recipe.instructions %></p>
+
+<%= link_to "編集", edit_recipe_path(@recipe) %>
+<%= link_to "削除", @recipe, data: { turbo_method: :delete, turbo_confirm: "本当に削除しますか？" } %>
+<%= link_to "一覧に戻る", recipes_path %>
+

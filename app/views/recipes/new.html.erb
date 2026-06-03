@@ -1,0 +1,22 @@
+<h1>新しいレシピを追加</h1>
+
+<%= form_with model: @recipe do |f| %>
+  <p>
+    <%= f.label :title, "料理名" %><br>
+    <%= f.text_field :title %>
+  </p>
+
+  <p>
+    <%= f.label :ingredients, "食材" %><br>
+    <%= f.text_area :ingredients %>
+  </p>
+
+  <p>
+    <%= f.label :instructions, "作り方" %><br>
+    <%= f.text_area :instructions %>
+  </p>
+
+  <%= f.submit "保存" %>
+<% end %>
+
+<%= link_to "一覧に戻る", recipes_path %>
